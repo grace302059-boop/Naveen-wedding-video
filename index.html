@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naveen &amp; Preethi - Wedding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #7A5C1F;
+      --primary-light: #E8D9B5;
+      --border-gold: #D4B46A;
+      --card-bg: #FFFDF7;
+      --text-dark: #222222;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: #F6F1E4;
+      color: var(--text-dark);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 20px 14px;
+    }
+
+    .container {
+      max-width: 440px;
+      width: 100%;
+      background: var(--card-bg);
+      border: 2px solid var(--border-gold);
+      border-radius: 18px;
+      padding: 24px 20px;
+      box-shadow: 0 12px 32px rgba(140, 100, 31, 0.12);
+      text-align: center;
+    }
+
+    .photo-frame {
+      width: 100%;
+      margin: 0 auto 20px;
+      border-radius: 14px;
+      padding: 5px;
+      border: 2px solid var(--primary-light);
+      background: #FFFEFA;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+
+    .photo-frame video,
+    .photo-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .couple-names {
+      font-family: 'Cinzel', serif;
+      font-size: 23px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+
+    .date-box {
+      background: linear-gradient(135deg, #FBF6E9 0%, #F4E9CC 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 18px;
+    }
+
+    .date-box .day {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .date-box .date {
+      font-family: 'Cinzel', serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-top: 2px;
+    }
+
+    .location-box {
+      background: #FFFFFF;
+      border: 1px solid #EFE4CA;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .event-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .event-time {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 4px 0;
+    }
+
+    .place-name {
+      font-size: 13px;
+      color: #555555;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+
+    .btn-map {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background-color: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 8px;
+      width: 100%;
+      transition: background 0.2s ease;
+    }
+
+    .btn-map:hover {
+      background-color: #5E4514;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="photo-frame">
+      <video src="VID-20261211-WA0015.mp4" autoplay loop muted playsinline controls></video>
+    </div>
+
+    <div class="couple-names">Naveen &amp; Preethi</div>
+
+    <div class="date-box">
+      <div class="day">Sunday</div>
+      <div class="date">09 MAY 2027</div>
+    </div>
+
+    <div class="location-box">
+      <div class="event-label">Holy Mass</div>
+      <div class="event-time">&#128338; 11:00 AM</div>
+      <div class="place-name">St. Joseph the Worker Roman Catholic Church</div>
+      <a class="btn-map" href="https://www.google.com/maps" target="_blank">
+        &#128205; Church Location
+      </a>
+    </div>
+
+    <div class="location-box">
+      <div class="event-label">Reception</div>
+      <div class="event-time">&#128338; 1:00 PM</div>
+      <div class="place-name">Community Hall, Karimugal</div>
+      <a class="btn-map" href="https://www.google.com/maps" target="_blank">
+        &#128205; Hall Location
+      </a>
+    </div>
+  </div>
+</body>
+</html>
